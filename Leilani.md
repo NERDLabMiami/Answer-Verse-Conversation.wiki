@@ -1,4 +1,3 @@
-# Leilani
 * Age: 20
 * Background: African American, politically engaged and active in numerous student organizations. Former tennis state champion.
 * Pronouns: She/Her
